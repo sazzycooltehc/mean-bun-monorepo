@@ -1,4 +1,4 @@
-# mean-bun-monorepo
+# Monorepo for MEAN app
 
 To install dependencies:
 
