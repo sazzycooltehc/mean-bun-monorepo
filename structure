@@ -1,0 +1,7 @@
+mean-bun-monorepo/
+├── apps/
+│   ├── client/
+│   └── server/
+├── packages/
+│   └── shared/
+└── package.json
